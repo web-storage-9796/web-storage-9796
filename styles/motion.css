@@ -114,7 +114,7 @@ html {
   animation: rise-in 800ms var(--ease-out) 120ms both;
 }
 
-.hero-buttons,
+.hero-actions,
 .service-actions {
   animation: rise-in 800ms var(--ease-out) 220ms both;
 }
@@ -124,7 +124,7 @@ html {
 }
 
 /* ===================================
-   Revelado al hacer scroll (lo activa /js/motion.js?v=c793f68a91e6)
+   Revelado al hacer scroll (lo activa /js/motion.js?v=6fcfb94236be)
    =================================== */
 
 html.js-reveal .reveal {

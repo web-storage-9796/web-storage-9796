@@ -797,168 +797,216 @@ nav a:has(.fa-whatsapp) {
 
 /* ===================================
    Hero Section
+   La foto vertical del Eixample se funde en el azul de la marca: en móvil
+   arriba, a todo el ancho; en escritorio, en la mitad derecha. El texto va
+   siempre sobre azul liso, alineado a la izquierda como en las páginas de
+   servicio.
    =================================== */
 
 .hero {
+  --hero-photo: clamp(250px, 68vw, 420px);
   position: relative;
-  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary-color) 100%);
+  background: var(--primary-dark);
   color: var(--white);
-  padding: 8.5rem var(--spacing-md) 4.5rem;
+  padding: 0 0 2.5rem;
   margin-top: var(--navbar-height, 69px);
   overflow: hidden;
   isolation: isolate;
 }
 
-.hero-image,
+.hero-image {
+  position: absolute;
+  inset: 0 0 auto;
+  height: var(--hero-photo);
+  overflow: hidden;
+  z-index: -1;
+}
+
 .hero-image img {
   display: block;
-  height: 100%;
-  inset: 0;
-  position: absolute;
   width: 100%;
-}
-
-.hero-image img {
+  height: 100%;
   object-fit: cover;
-  object-position: center center;
+  object-position: center 30%;
 }
 
-.hero-overlay {
+.hero-image::after {
+  content: "";
   position: absolute;
   inset: 0;
-  background:
-    radial-gradient(ellipse 80% 60% at 50% 40%, rgba(11, 21, 48, 0.25), transparent 70%),
-    linear-gradient(180deg, rgba(11, 21, 48, 0.62) 0%, rgba(11, 21, 48, 0.55) 55%, rgba(11, 21, 48, 0.82) 100%);
-  z-index: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(11, 21, 48, 0) 0%,
+    rgba(11, 21, 48, 0.2) 35%,
+    rgba(11, 21, 48, 0.82) 68%,
+    var(--primary-dark) 92%
+  );
 }
 
-.hero-content {
-  position: relative;
-  z-index: 2;
-  max-width: 920px;
-  margin: 0 auto;
-  text-align: center;
+.hero .hero-content {
+  padding-top: calc(var(--hero-photo) - 7rem);
+}
+
+.hero-content .google-rating-inline-row {
+  margin-bottom: 0.75rem;
 }
 
 .hero-title {
-  font-size: clamp(2rem, 4.8vw, 3.6rem);
+  font-size: clamp(2.6rem, 11.5vw, 3.25rem);
   font-weight: 800;
-  line-height: 1.06;
-  letter-spacing: -0.03em;
-  margin-bottom: 1.25rem;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  margin: 0 0 1rem;
   color: var(--white);
-  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.35);
+  text-wrap: balance;
 }
 
 .hero-subtitle {
-  font-size: 1.2rem;
-  max-width: 44rem;
-  margin: 0 auto var(--spacing-xl);
-  line-height: 1.55;
-  color: rgba(255, 255, 255, 0.9);
-  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.4);
-  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 34rem;
+  margin: 0 0 1.75rem;
+  color: rgba(255, 255, 255, 0.78);
 }
 
-.hero-buttons {
-  display: flex;
-  gap: 0.875rem;
-  justify-content: center;
-  flex-wrap: wrap;
-  margin-bottom: var(--spacing-lg);
+.hero-subtitle strong,
+.section-description.white strong {
+  font-weight: 600;
+  color: var(--white);
+}
+
+/* Llamar y WhatsApp: dos botones iguales, uno al lado del otro */
+.hero-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.625rem;
+  max-width: 26rem;
 }
 
 .hero .btn {
-  font-size: 1.05rem;
-  padding: 1rem 1.9rem;
-  letter-spacing: 0.005em;
-  position: relative;
-  overflow: hidden;
+  min-width: 0;
+  padding: 0.9rem 0.75rem;
+  font-size: 1rem;
+  white-space: nowrap;
 }
 
-/* Brillo que recorre los botones del hero al pasar el ratón */
-.hero .btn::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: -100%;
-  width: 60%;
-  height: 100%;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.22), transparent);
-  transform: skewX(-18deg);
-  transition: left 0.8s var(--ease-out);
-  pointer-events: none;
+.hero .btn:focus-visible {
+  outline: 3px solid var(--white);
+  outline-offset: 3px;
 }
 
-.hero .btn:hover::after {
-  left: 160%;
-}
-
-.hero .btn-primary {
-  font-weight: 800;
+.hero .btn-call {
+  background: var(--accent-color);
+  color: var(--primary-dark);
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.2),
-    0 12px 32px -10px rgba(47, 91, 211, 0.75);
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    0 10px 24px -12px rgba(242, 182, 52, 0.7);
 }
 
-.hero .btn-primary:hover {
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.2),
-    0 18px 40px -12px rgba(47, 91, 211, 0.85);
-  transform: translateY(-3px);
+.hero .btn-call:hover {
+  background: #f6c552;
+  color: var(--primary-dark);
+  transform: translateY(-2px);
 }
 
 .hero .btn-whatsapp:hover {
-  transform: translateY(-3px);
+  transform: translateY(-2px);
 }
 
-/* Secundario: cristal blanco para no competir con las llamadas */
-.hero .btn-secondary {
-  background: rgba(255, 255, 255, 0.12);
-  color: var(--white);
-  border: 1px solid rgba(255, 255, 255, 0.4);
-  font-weight: 700;
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
-}
-
-.hero .btn-secondary:hover {
-  background: var(--white);
-  border-color: var(--white);
-  color: var(--primary-color);
-  transform: translateY(-3px);
-  box-shadow: 0 16px 32px -14px rgba(0, 0, 0, 0.45);
-}
-
+/* Ventajas: rejilla de 2 × 2 bajo una línea fina */
 .hero-features {
-  display: flex;
-  gap: 0.625rem;
-  justify-content: center;
-  flex-wrap: wrap;
-  margin-top: var(--spacing-xl);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.85rem 1.25rem;
+  max-width: 34rem;
+  margin: 1.75rem 0 0;
+  padding: 1.25rem 0 0;
+  list-style: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .hero-feature {
   display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  border-radius: 999px;
-  padding: 0.5rem 1.05rem;
-  font-size: 0.875rem;
-  font-weight: 500;
-  color: rgba(255, 255, 255, 0.92);
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
-  transition:
-    background-color var(--transition-base),
-    border-color var(--transition-base);
+  align-items: flex-start;
+  gap: 0.55rem;
+  font-size: 0.85rem;
+  line-height: 1.35;
+  color: rgba(255, 255, 255, 0.82);
 }
 
-.hero-feature:hover {
-  background: rgba(255, 255, 255, 0.14);
-  border-color: rgba(242, 182, 52, 0.45);
+.hero-feature .feature-icon {
+  width: 1.1rem;
+  margin-top: 0.05rem;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+/* Móviles muy estrechos: botones y ventajas, en una columna */
+@media (max-width: 359px) {
+  .hero-actions,
+  .hero-features {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Escritorio: texto a la izquierda, foto en la mitad derecha */
+@media (min-width: 901px) {
+  .hero {
+    display: flex;
+    align-items: center;
+    min-height: min(660px, calc(100svh - var(--navbar-height, 69px)));
+    padding: 4.5rem 0;
+  }
+
+  .hero-image {
+    inset: 0 0 0 46%;
+    height: auto;
+  }
+
+  .hero-image img {
+    object-position: center;
+  }
+
+  .hero-image::after {
+    background: linear-gradient(
+      90deg,
+      var(--primary-dark) 0%,
+      rgba(11, 21, 48, 0.6) 18%,
+      rgba(11, 21, 48, 0.08) 52%,
+      rgba(11, 21, 48, 0) 100%
+    );
+  }
+
+  .hero .hero-content {
+    width: 100%;
+    padding-top: 0;
+  }
+
+  .hero-content > * {
+    max-width: 36rem;
+  }
+
+  .hero-content > .hero-actions {
+    max-width: 26rem;
+  }
+
+  .hero-title {
+    font-size: clamp(3.25rem, 5vw, 4.5rem);
+    margin-bottom: 1.25rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 2.25rem;
+  }
+
+  .hero-features {
+    margin-top: 2.25rem;
+  }
+
+  .hero-feature {
+    font-size: 0.9rem;
+  }
 }
 
 .feature-icon {
@@ -2581,33 +2629,6 @@ nav a:has(.fa-whatsapp) {
     left: auto;
   }
 
-  .hero {
-    padding: 4rem var(--spacing-md) 3.25rem;
-  }
-
-  .hero-subtitle {
-    font-size: 1.05rem;
-    margin-bottom: var(--spacing-lg);
-  }
-
-  .hero-feature {
-    font-size: 0.85rem;
-  }
-
-  .hero-buttons {
-    flex-direction: column;
-    width: 100%;
-  }
-
-  .hero-buttons .btn {
-    width: 100%;
-  }
-
-  .hero-features {
-    gap: 0.5rem;
-    margin-top: var(--spacing-lg);
-  }
-
   .services-grid,
   .features-grid,
   .communities-grid {
@@ -2698,10 +2719,6 @@ nav a:has(.fa-whatsapp) {
 
   .container {
     padding: 0 var(--spacing-sm);
-  }
-
-  .hero {
-    padding-top: 3.25rem;
   }
 
   .service-card,
@@ -2798,7 +2815,7 @@ nav a:has(.fa-whatsapp) {
 /* Print Styles */
 @media print {
   .header,
-  .hero-buttons,
+  .hero-actions,
   .contact-form-wrapper {
     display: none;
   }
