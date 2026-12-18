@@ -1371,6 +1371,14 @@ nav a:has(.fa-whatsapp) {
   background: var(--light-bg);
 }
 
+.seo-content + .faq {
+  padding-top: var(--spacing-xl);
+}
+
+.general-packs + .service-area {
+  padding-top: var(--spacing-xl);
+}
+
 .seo-content-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
