@@ -1021,14 +1021,22 @@ main {
   }
 
   .service-hero-media {
-    flex: 1 1 0;
-    min-height: 4.5rem;
+    flex: 1 1 auto;
+    min-height: 0;
     width: 100%;
+  }
+
+  /* Alto mínimo de la foto, en proporción a su ancho: con menos se corta el
+     sujeto. El punto focal de cada una está en ServiceHero.astro. */
+  .service-hero-media::before {
+    content: "";
+    display: block;
+    padding-top: 43%;
   }
 
   .service-hero--inset .service-hero-media {
     align-self: stretch;
-    min-height: 4.5rem;
+    min-height: 0;
     padding: 0;
   }
 
@@ -1231,11 +1239,13 @@ main {
 }
 
 /* Pantallas bajas: antes la foto y el titular que el antetítulo */
-@media (max-width: 720px) and (max-height: 600px) {
+@media (max-width: 720px) and (max-height: 700px) {
   .service-eyebrow {
     display: none;
   }
+}
 
+@media (max-width: 720px) and (max-height: 600px) {
   .service-lede {
     font-size: 0.9rem;
     line-height: 1.45;
@@ -1243,7 +1253,7 @@ main {
 }
 
 /* Móvil en horizontal: foto y texto en paralelo, no uno sobre otro */
-@media (max-width: 959px) and (max-height: 500px) and (orientation: landscape) {
+@media (max-width: 959px) and (max-height: 700px) and (orientation: landscape) {
   .service-hero {
     flex-direction: row;
   }
