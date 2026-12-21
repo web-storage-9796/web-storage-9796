@@ -941,11 +941,72 @@ nav a:has(.fa-whatsapp) {
   text-align: center;
 }
 
-/* Móviles muy estrechos: botones y ventajas, en una columna */
+/* Móviles muy estrechos: botones más compactos para que quepan en una fila */
 @media (max-width: 359px) {
-  .hero-actions,
+  .hero .btn {
+    gap: 0.4rem;
+    padding-inline: 0.4rem;
+    font-size: 0.9rem;
+  }
+}
+
+/* Móvil y tableta: el hero ocupa justo la pantalla visible bajo la cabecera
+   (svh = con las barras del navegador desplegadas). El texto manda y la foto
+   se queda con el alto que sobra; si no cabe, el hero crece sin cortar nada. */
+@media (max-width: 900px) {
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(5.5rem, 1fr) auto;
+    min-height: calc(100svh - var(--navbar-height, 69px));
+    padding-bottom: clamp(1rem, 3svh, 2.5rem);
+  }
+
+  /* La foto sigue por detrás de la puntuación y el inicio del título */
+  .hero-image {
+    position: relative;
+    inset: auto;
+    height: auto;
+    margin-bottom: -6rem;
+  }
+
+  .hero-image img {
+    position: absolute;
+    inset: 0;
+  }
+
+  .hero .hero-content {
+    padding-top: 0;
+  }
+
+  .hero-title {
+    font-size: clamp(2rem, min(11.5vw, 7svh), 3.25rem);
+    margin-bottom: clamp(0.6rem, 2svh, 1rem);
+  }
+
+  .hero-subtitle {
+    line-height: 1.5;
+    margin-bottom: clamp(0.9rem, 2.6svh, 1.75rem);
+  }
+
   .hero-features {
-    grid-template-columns: 1fr;
+    gap: clamp(0.5rem, 1.4svh, 0.85rem) 1.25rem;
+    margin-top: clamp(0.9rem, 2.6svh, 1.75rem);
+    padding-top: clamp(0.75rem, 2svh, 1.25rem);
+  }
+}
+
+/* Pantallas bajas: antes la foto y los botones que las ventajas */
+@media (max-width: 900px) and (max-height: 600px) {
+  .hero-features {
+    display: none;
+  }
+}
+
+/* Móvil en horizontal: la foto queda como fondo del inicio del texto */
+@media (max-width: 900px) and (max-height: 500px) and (orientation: landscape) {
+  .hero {
+    grid-template-rows: minmax(1rem, 1fr) auto;
   }
 }
 
@@ -2743,7 +2804,7 @@ nav a:has(.fa-whatsapp) {
     position: fixed;
     right: 1rem;
     top: 50%;
-    transform: translate(4rem, -50%);
+    transform: translate(1rem, -50%);
     transition:
       opacity var(--transition-base),
       transform var(--transition-slow),
