@@ -941,12 +941,11 @@ nav a:has(.fa-whatsapp) {
   text-align: center;
 }
 
-/* Móviles muy estrechos: botones más compactos para que quepan en una fila */
+/* Móviles muy estrechos: botones y ventajas, en una columna */
 @media (max-width: 359px) {
-  .hero .btn {
-    gap: 0.4rem;
-    padding-inline: 0.4rem;
-    font-size: 0.9rem;
+  .hero-actions,
+  .hero-features {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -980,12 +979,10 @@ nav a:has(.fa-whatsapp) {
   }
 
   .hero-title {
-    font-size: clamp(2rem, min(11.5vw, 7svh), 3.25rem);
     margin-bottom: clamp(0.6rem, 2svh, 1rem);
   }
 
   .hero-subtitle {
-    line-height: 1.5;
     margin-bottom: clamp(0.9rem, 2.6svh, 1.75rem);
   }
 
