@@ -23,20 +23,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
     defer(function() {
         initFAQ();
-        adaptMapZoom();
     });
 });
-
-// ======================================
-// Adapt Map Zoom on Mobile
-// ======================================
-
-function adaptMapZoom() {
-    const iframe = document.getElementById('map-iframe');
-    const base = 'https://www.google.com/maps/d/u/3/embed?mid=13kZYriuUxUpsJt3kzK1FVElKeX04L9U&ehbc=2E312F&noprof=1';
-    const zoom = window.innerWidth < 768 ? 10 : 11; // lower zoom on mobile
-    iframe.src = base + '&z=' + zoom;
-}
 
 // ======================================
 // Mobile Menu Toggle

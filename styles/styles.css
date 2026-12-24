@@ -167,21 +167,10 @@ img {
   box-shadow: var(--shadow-lg);
   background: var(--light-bg);
 }
-.map-embed-wrapper iframe {
-  width: 100%;
-  min-height: 320px;
-  height: 480px;
-  border: none;
-  display: block;
-}
 @media (max-width: 700px) {
   .map-embed-wrapper {
     max-width: 100%;
     border-radius: var(--border-radius-lg);
-  }
-  .map-embed-wrapper iframe {
-    height: 300px;
-    min-height: 200px;
   }
 }
 
