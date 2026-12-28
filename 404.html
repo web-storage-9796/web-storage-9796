@@ -1,3 +1,1537 @@
-<!DOCTYPE html><html lang="es" data-astro-cid-ibpinaeu><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Página no encontrada | Merafex</title><meta name="robots" content="noindex, follow"><link rel="icon" href="/favicon.ico?v=c8fad9cbeb7c" sizes="48x48"><link rel="preload" href="/fonts/manrope-latin-wght.woff2?v=a30ddcd34970" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/styles/fontawesome-subset.css?v=de831080df8b"><link rel="stylesheet" href="/styles/service-pages.css?v=b3b8f4b1d0bb"><link rel="stylesheet" href="/styles/footer.css?v=3e205467976e"><style>.not-found[data-astro-cid-ibpinaeu]{padding:3rem 1.5rem 4rem}.not-found-logo[data-astro-cid-ibpinaeu]{margin-bottom:2rem;display:inline-block}.not-found[data-astro-cid-ibpinaeu] h1[data-astro-cid-ibpinaeu]{margin:0 0 1rem}.not-found[data-astro-cid-ibpinaeu] ul[data-astro-cid-ibpinaeu]{gap:.5rem;padding-left:1.25rem;display:grid}
+<!DOCTYPE html><html lang="es" data-astro-cid-ibpinaeu><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Página no encontrada | Merafex</title><meta name="robots" content="noindex, follow"><link rel="icon" href="/favicon.ico?v=900ae8da519f" sizes="48x48"><link rel="preload" href="/fonts/manrope-latin-wght.woff2?v=a30ddcd34970" as="font" type="font/woff2" crossorigin><style>/* Font Awesome Free 6.7.2 — subset generado por tools/generate-fontawesome-subset.mjs. No editar. */
+/* Licencia: https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1) */
+
+@font-face {
+  font-family: "Font Awesome 6 Free";
+  font-style: normal;
+  font-weight: 900;
+  font-display: block;
+  src: url("/fonts/fa-solid-900.subset.32ff1542.woff2?v=32ff1542be0b") format("woff2");
+}
+
+@font-face {
+  font-family: "Font Awesome 6 Brands";
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url("/fonts/fa-brands-400.subset.ef6df47f.woff2?v=ef6df47f8489") format("woff2");
+}
+
+.fas,
+.fa,
+.fa-solid {
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+}
+
+.fab,
+.fa-brands {
+  font-family: "Font Awesome 6 Brands";
+  font-weight: 400;
+}
+
+.fas,
+.fa,
+.fa-solid,
+.fab,
+.fa-brands {
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  display: inline-block;
+  font-style: normal;
+  font-variant: normal;
+  line-height: 1;
+  text-rendering: auto;
+}
+
+/* Solid */
+.fa-arrow-left::before { content: "\f060"; }
+.fa-arrow-up::before { content: "\f062"; }
+.fa-award::before { content: "\f559"; }
+.fa-building-columns::before { content: "\f19c"; }
+.fa-check::before { content: "\f00c"; }
+.fa-chevron-left::before { content: "\f053"; }
+.fa-chevron-right::before { content: "\f054"; }
+.fa-circle-info::before { content: "\f05a"; }
+.fa-clipboard-check::before { content: "\f46c"; }
+.fa-clock::before { content: "\f017"; }
+.fa-envelope::before { content: "\f0e0"; }
+.fa-euro-sign::before { content: "\f153"; }
+.fa-file-invoice::before { content: "\f570"; }
+.fa-language::before { content: "\f1ab"; }
+.fa-location-dot::before { content: "\f3c5"; }
+.fa-money-bill-wave::before { content: "\f53a"; }
+.fa-phone-flip::before { content: "\f879"; }
+.fa-plus::before { content: "\2b"; }
+.fa-star::before { content: "\f005"; }
+.fa-stopwatch::before { content: "\f2f2"; }
+.fa-tag::before { content: "\f02b"; }
+.fa-truck-fast::before { content: "\f48b"; }
+.fa-user-gear::before { content: "\f4fe"; }
+.fa-user-shield::before { content: "\f505"; }
+
+/* Brands */
+.fa-facebook-f::before { content: "\f39e"; }
+.fa-instagram::before { content: "\f16d"; }
+.fa-whatsapp::before { content: "\f232"; }
+
+:root {
+  --fa-arrow-right: "\f061";
+  --fa-bolt: "\f0e7";
+  --fa-building: "\f1ad";
+  --fa-calendar-days: "\f073";
+  --fa-check: "\f00c";
+  --fa-city: "\f64f";
+  --fa-door-closed: "\f52a";
+  --fa-handshake: "\f2b5";
+  --fa-house: "\f015";
+  --fa-key: "\f084";
+  --fa-list-check: "\f0ae";
+  --fa-lock: "\f023";
+  --fa-magnifying-glass: "\f002";
+  --fa-phone-flip: "\f879";
+  --fa-screwdriver-wrench: "\f7d9";
+  --fa-shield-halved: "\f3ed";
+  --fa-store: "\f54e";
+  --fa-triangle-exclamation: "\f071";
+  --fa-window-maximize: "\f2d0";
+}
+</style><style>/* ===================================
+   Páginas de servicio
+   Marino de la marca para la cabecera y el panel de contacto, amarillo solo
+   para la acción principal (llamar), y una columna de lectura sobria.
+   =================================== */
+
+:root {
+  --service-navy: #0d1b3d;
+  --service-navy-soft: #1a2b55;
+  --service-ink-dark: #0d1b3d;
+  --service-blue: #2650c4;
+  --service-ink: #18223b;
+  --service-muted: #586378;
+  --service-surface: #f2f5f9;
+  --service-tint: #e8eef7;
+  --service-line: #dde3ec;
+  --service-accent: #f2b634;
+  --service-accent-dark: #d99a12;
+  --service-radius: 14px;
+  --service-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --service-shadow-sm: 0 1px 2px rgba(13, 27, 61, 0.06);
+  --service-shadow-md: 0 8px 20px -12px rgba(13, 27, 61, 0.25);
+  --service-shadow: 0 18px 40px -22px rgba(13, 27, 61, 0.35);
+  --service-measure: 68ch;
+  --service-font: "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #fff;
+  margin: 0;
+  color: var(--service-ink);
+  font-family: var(--service-font);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--service-font);
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+a {
+  color: inherit;
+}
+
+.service-shell {
+  width: min(1180px, calc(100% - 3rem));
+  margin: 0 auto;
+}
+
+/* ===================================
+   Cabecera (estilo visual en navbar.css)
+   =================================== */
+
+.service-header {
+  z-index: 1000;
+}
+
+.service-header .service-shell {
+  margin: 0 auto;
+  max-width: 1300px;
+  padding: 0 1.5rem;
+}
+
+.service-navbar > .service-shell {
+  flex: 1;
+  min-width: 0;
+}
+
+.service-navbar > .lang-switcher {
+  flex-shrink: 0;
+  padding: 0 1rem;
+}
+
+.service-header .nav-wrapper {
+  min-width: 0;
+  width: 100%;
+}
+
+.service-brand {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.service-brand img {
+  display: block;
+  height: 40px;
+  width: auto;
+}
+
+.service-header .btn-call-header--whatsapp {
+  background: #25d366;
+}
+
+.lang-switcher {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.sr-only {
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  width: 1px;
+  clip: rect(0, 0, 0, 0);
+}
+
+main {
+  padding-top: var(--navbar-height, 69px);
+}
+
+/* ===================================
+   Hero: texto sobre marino a la izquierda, foto entera a la derecha
+   =================================== */
+
+.service-hero {
+  background: var(--service-navy);
+  color: #fff;
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+  min-height: min(560px, calc(100svh - var(--navbar-height, 69px)));
+}
+
+.service-hero-copy {
+  align-self: center;
+  max-width: calc(1180px * 0.54);
+  padding: 4.5rem 3.5rem 4.5rem 0;
+  margin-left: max(1.5rem, calc((100vw - 1180px) / 2));
+}
+
+/* overflow: el zoom de entrada de la foto (hero-settle, motion.css) no debe
+   salirse de su columna */
+.service-hero-media {
+  min-height: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.service-hero-media picture {
+  display: contents;
+}
+
+.service-hero-image {
+  display: block;
+  height: 100%;
+  inset: 0;
+  object-fit: cover;
+  position: absolute;
+  width: 100%;
+}
+
+/* Foto de baja resolución: enmarcada, sin estirar */
+.service-hero--inset .service-hero-media {
+  align-self: center;
+  min-height: 0;
+  padding: 3rem max(1.5rem, calc((100vw - 1180px) / 2)) 3rem 0;
+}
+
+.service-hero--inset .service-hero-image {
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  height: auto;
+  max-width: 450px;
+  position: static;
+  /* Enmarcada, el zoom de entrada se saldría del marco */
+  animation: none;
+}
+
+.service-hero-credit {
+  background: rgba(13, 27, 61, 0.7);
+  border-radius: 6px;
+  bottom: 0.6rem;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.7rem;
+  line-height: 1.3;
+  padding: 0.2rem 0.45rem;
+  position: absolute;
+  right: 0.6rem;
+  text-decoration: none;
+}
+
+.service-hero-credit:hover,
+.service-hero-credit:focus-visible {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.service-eyebrow {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 1.25rem 0 0;
+}
+
+.service-hero h1 {
+  font-size: clamp(2.25rem, 4.2vw, 3.6rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1.04;
+  margin: 0.4rem 0 1.25rem;
+}
+
+.service-lede {
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 1.125rem;
+  line-height: 1.65;
+  margin: 0;
+  max-width: 34rem;
+}
+
+.service-lede strong {
+  color: var(--service-accent);
+  font-weight: 700;
+}
+
+.service-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2.25rem;
+}
+
+/* ===================================
+   Botones
+   =================================== */
+
+.service-button {
+  align-items: center;
+  background: var(--service-accent);
+  border: 1.5px solid var(--service-accent);
+  border-radius: 10px;
+  color: var(--service-navy);
+  display: inline-flex;
+  font-family: var(--service-font);
+  font-size: 1rem;
+  font-weight: 800;
+  gap: 0.6rem;
+  justify-content: center;
+  min-height: 50px;
+  padding: 0.75rem 1.35rem;
+  text-decoration: none;
+  transition: background-color 200ms var(--service-ease), border-color 200ms var(--service-ease), color 200ms var(--service-ease);
+}
+
+.service-button:hover {
+  background: #f6c552;
+  border-color: #f6c552;
+}
+
+.service-button:active {
+  transform: scale(0.98);
+}
+
+.service-button--outline {
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.45);
+  color: #fff;
+}
+
+.service-button--outline:hover {
+  background: #fff;
+  border-color: #fff;
+  color: var(--service-navy);
+}
+
+.service-button--outline .fa-whatsapp {
+  color: #25d366;
+}
+
+/* ===================================
+   Cuerpo: columna de lectura + panel de contacto fijo
+   =================================== */
+
+.service-main {
+  padding: 4.5rem 0 5rem;
+}
+
+.service-layout {
+  align-items: start;
+  display: grid;
+  gap: 4.5rem;
+  grid-template-columns: minmax(0, 1fr) 300px;
+}
+
+.service-body {
+  min-width: 0;
+}
+
+.service-body > :first-child {
+  margin-top: 0;
+}
+
+.service-aside {
+  position: sticky;
+  top: calc(var(--navbar-height, 69px) + 1.5rem);
+}
+
+.service-aside-panel {
+  background: var(--service-navy);
+  border-radius: 18px;
+  color: #fff;
+  padding: 1.75rem 1.6rem 1.5rem;
+}
+
+.service-aside-title {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.service-aside-phone {
+  color: var(--service-accent);
+  display: block;
+  font-size: 2.15rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  margin: 0.2rem 0 0.75rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.service-aside-phone:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
+}
+
+.service-aside-price {
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 0 0 1.25rem;
+}
+
+.service-aside-actions {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.service-aside-actions .service-button {
+  width: 100%;
+}
+
+.service-aside-facts {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 0.88rem;
+  line-height: 1.55;
+  margin: 1.5rem 0 0;
+  padding-top: 1.25rem;
+}
+
+.service-aside-facts dt {
+  font-weight: 700;
+}
+
+.service-aside-facts dd {
+  color: rgba(255, 255, 255, 0.82);
+  margin: 0.2rem 0 0;
+}
+
+.service-aside-facts dd span {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.service-aside-languages {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin: 0.85rem 0 0;
+}
+
+/* ===================================
+   Primer bloque: lo que más hacemos (antes, tarjetas)
+   Filas con título y texto; con foto, miniatura a la izquierda.
+   =================================== */
+
+.service-grid {
+  border-top: 2px solid var(--service-navy);
+  display: grid;
+  margin: 0;
+}
+
+.service-grid:not(:has(.service-card)) {
+  display: none;
+}
+
+.service-card {
+  border-bottom: 1px solid var(--service-line);
+  column-gap: 2rem;
+  display: grid;
+  grid-template-columns: minmax(0, 0.42fr) minmax(0, 1fr);
+  padding: 1.4rem 0;
+}
+
+.service-card h2 {
+  align-items: baseline;
+  color: var(--service-ink);
+  display: flex;
+  font-size: 1.08rem;
+  font-weight: 800;
+  gap: 0.6rem;
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+  margin: 0;
+}
+
+.service-card h2::before {
+  color: var(--service-accent-dark);
+  content: var(--fa-lock);
+  flex: none;
+  font-family: "Font Awesome 6 Free";
+  font-size: 0.85rem;
+  font-weight: 900;
+  width: 1.1rem;
+}
+
+.service-card p {
+  color: var(--service-muted);
+  font-size: 0.98rem;
+  line-height: 1.65;
+  margin: 0;
+}
+
+.service-card > p {
+  grid-column: 2;
+}
+
+.service-card > h2 + p {
+  grid-row: 1;
+}
+
+.service-card p + p {
+  margin-top: 0.6rem;
+}
+
+.service-card--with-image {
+  align-items: start;
+  grid-template-columns: 200px minmax(0, 1fr);
+}
+
+.service-card picture {
+  display: block;
+}
+
+.service-card-image {
+  aspect-ratio: 4 / 3;
+  border-radius: 10px;
+  display: block;
+  height: auto;
+  object-fit: cover;
+  width: 100%;
+}
+
+.service-card-content h2 {
+  margin-bottom: 0.45rem;
+}
+
+/* Icono de la fila según el modificador; también lo leen las secciones */
+:is(.service-card--home) h2::before {
+  content: var(--fa-house);
+}
+
+:is(.service-card--store) h2::before {
+  content: var(--fa-store);
+}
+
+:is(.service-card--building) h2::before {
+  content: var(--fa-building);
+}
+
+:is(.service-card--city) h2::before {
+  content: var(--fa-city);
+}
+
+:is(.service-card--door) h2::before {
+  content: var(--fa-door-closed);
+}
+
+:is(.service-card--window) h2::before {
+  content: var(--fa-window-maximize);
+}
+
+:is(.service-card--key) h2::before {
+  content: var(--fa-key);
+}
+
+:is(.service-card--lock) h2::before {
+  content: var(--fa-lock);
+}
+
+:is(.service-card--shield) h2::before {
+  content: var(--fa-shield-halved);
+}
+
+:is(.service-card--tools) h2::before {
+  content: var(--fa-screwdriver-wrench);
+}
+
+:is(.service-card--alert) h2::before {
+  content: var(--fa-triangle-exclamation);
+}
+
+:is(.service-card--bolt) h2::before {
+  content: var(--fa-bolt);
+}
+
+:is(.service-card--phone) h2::before {
+  content: var(--fa-phone-flip);
+}
+
+:is(.service-card--checklist) h2::before {
+  content: var(--fa-list-check);
+}
+
+:is(.service-card--inspect) h2::before {
+  content: var(--fa-magnifying-glass);
+}
+
+:is(.service-card--handshake) h2::before {
+  content: var(--fa-handshake);
+}
+
+:is(.service-card--calendar) h2::before {
+  content: var(--fa-calendar-days);
+}
+
+/* Catálogo de comunidades: más estrecho que en la portada */
+.service-body .community-services {
+  padding-top: 0;
+}
+
+.service-body .community-services .community-services-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* ===================================
+   Secciones de contenido
+   =================================== */
+
+.service-section {
+  margin-top: 3.5rem;
+}
+
+.service-section h2,
+.service-faq h2 {
+  color: var(--service-ink);
+  font-size: clamp(1.45rem, 2.3vw, 1.85rem);
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0 0 1rem;
+  max-width: 30ch;
+}
+
+.service-section p {
+  color: var(--service-muted);
+  margin: 0 0 1rem;
+  max-width: var(--service-measure);
+}
+
+.service-section p:last-child {
+  margin-bottom: 0;
+}
+
+.service-section strong {
+  color: var(--service-ink);
+}
+
+.service-section-content {
+  min-width: 0;
+}
+
+.service-section-intro {
+  align-items: flex-start;
+  display: flex;
+  gap: 2.5rem;
+}
+
+.service-section-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.service-section a {
+  color: var(--service-blue);
+  font-weight: 600;
+  text-decoration-color: rgba(38, 80, 196, 0.35);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+
+.service-section a:hover {
+  text-decoration-color: currentColor;
+}
+
+/* Panel de nota: el texto que antes llevaba degradado y barra amarilla */
+.service-section--tint {
+  background: var(--service-surface);
+  border-radius: 16px;
+  padding: 2rem 2.25rem;
+}
+
+.service-section--tint h2 {
+  font-size: clamp(1.3rem, 2vw, 1.55rem);
+}
+
+.service-section--compact + .service-section {
+  margin-top: 2rem;
+}
+
+.service-section-image {
+  flex: 0 0 150px;
+  height: 150px;
+  object-fit: contain;
+  width: 150px;
+}
+
+.service-section-intro picture {
+  display: contents;
+}
+
+.service-section-photo {
+  aspect-ratio: 4 / 5;
+  border-radius: 12px;
+  flex: none;
+  height: auto;
+  object-fit: cover;
+  width: min(34%, 260px);
+}
+
+.service-section-photo--wide {
+  aspect-ratio: 1488 / 919;
+  object-fit: contain;
+  width: min(44%, 380px);
+}
+
+.service-checklist {
+  display: grid;
+  gap: 0.15rem 2rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  list-style: none;
+  margin: 1.25rem 0 0;
+  padding: 0;
+}
+
+.service-checklist li {
+  color: var(--service-muted);
+  font-size: 0.98rem;
+  line-height: 1.6;
+  padding: 0.4rem 0 0.4rem 1.6rem;
+  position: relative;
+}
+
+.service-checklist li::before {
+  color: var(--service-accent-dark);
+  content: var(--fa-check);
+  font-family: "Font Awesome 6 Free";
+  font-size: 0.8rem;
+  font-weight: 900;
+  left: 0;
+  position: absolute;
+  top: 0.48rem;
+}
+
+/* Marcas */
+.service-brands {
+  margin-top: 2.25rem;
+}
+
+.service-brands h3 {
+  color: var(--service-ink);
+  font-size: 1.05rem;
+  margin: 0 0 0.35rem;
+}
+
+.service-brands > p {
+  margin: 0 0 1rem;
+}
+
+.service-brands-list {
+  border-left: 1px solid var(--service-line);
+  border-top: 1px solid var(--service-line);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.service-brand-logo {
+  align-items: center;
+  border-bottom: 1px solid var(--service-line);
+  border-right: 1px solid var(--service-line);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  justify-content: center;
+  min-height: 104px;
+  padding: 0.75rem 1rem;
+}
+
+.service-brand-logo img {
+  display: block;
+  height: 52px;
+  object-fit: contain;
+  width: min(100%, 150px);
+}
+
+.service-brand-logo img[data-brand="mul-t-lock"] {
+  margin-bottom: 0.5rem;
+  transform: scale(1.25) translateY(-0.2rem);
+}
+
+.service-brand-logo span {
+  color: var(--service-muted);
+  font-size: 0.76rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* Tabla de precios */
+.service-price-table {
+  margin: 1.5rem 0 0;
+  overflow-x: auto;
+}
+
+.service-price-table table {
+  background: #fff;
+  border-collapse: collapse;
+  min-width: 100%;
+}
+
+.service-price-table caption {
+  color: var(--service-ink);
+  font-weight: 700;
+  padding: 0 0 0.75rem;
+  text-align: left;
+}
+
+.service-price-table th,
+.service-price-table td {
+  border-bottom: 1px solid var(--service-line);
+  font-size: 0.95rem;
+  padding: 0.75rem 1rem 0.75rem 0;
+  text-align: left;
+  vertical-align: top;
+}
+
+.service-price-table thead th {
+  border-bottom: 2px solid var(--service-navy);
+  color: var(--service-navy);
+  font-weight: 800;
+}
+
+.service-price-table tbody th {
+  color: var(--service-ink);
+  font-weight: 600;
+}
+
+.service-price-table td {
+  color: var(--service-ink);
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  padding-right: 0;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.service-price-table thead th:last-child {
+  text-align: right;
+}
+
+.service-section--tint .service-price-table table {
+  background: transparent;
+}
+
+.service-price-note {
+  font-size: 0.9rem;
+  margin: 0.75rem 0 0;
+}
+
+.service-updated {
+  color: var(--service-muted);
+  font-size: 0.88rem;
+  margin: 3rem 0 0;
+}
+
+/* ===================================
+   Preguntas frecuentes
+   =================================== */
+
+.service-faq {
+  margin-top: 4rem;
+}
+
+.service-faq-list {
+  border-top: 2px solid var(--service-navy);
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--service-line);
+}
+
+.faq-question {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  color: var(--service-ink);
+  cursor: pointer;
+  display: flex;
+  font-family: var(--service-font);
+  font-size: 1.05rem;
+  font-weight: 700;
+  gap: 1.5rem;
+  justify-content: space-between;
+  letter-spacing: -0.01em;
+  line-height: 1.4;
+  padding: 1.15rem 0;
+  text-align: left;
+  width: 100%;
+}
+
+.faq-question:hover {
+  color: var(--service-blue);
+}
+
+.faq-icon {
+  color: var(--service-navy);
+  flex: none;
+  font-size: 0.85rem;
+  transition: transform 320ms var(--service-ease);
+}
+
+.faq-item.active .faq-icon {
+  transform: rotate(45deg);
+}
+
+.js-faq-ready .faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.45s var(--service-ease);
+}
+
+.js-faq-ready .faq-item.active .faq-answer {
+  max-height: 640px;
+}
+
+/* Altura real animada donde el navegador lo permite */
+@supports (interpolate-size: allow-keywords) {
+  .js-faq-ready .faq-answer {
+    interpolate-size: allow-keywords;
+    height: 0;
+    max-height: none;
+    transition: height 0.45s var(--service-ease);
+  }
+
+  .js-faq-ready .faq-item.active .faq-answer {
+    height: auto;
+    max-height: none;
+  }
+}
+
+.faq-answer p {
+  color: var(--service-muted);
+  font-size: 0.98rem;
+  line-height: 1.7;
+  margin: 0;
+  max-width: var(--service-measure);
+  padding: 0 2.5rem 1.25rem 0;
+}
+
+.faq-answer p + p {
+  margin-top: -0.6rem;
+}
+
+/* ===================================
+   Enlaces relacionados
+   =================================== */
+
+.service-related {
+  border-top: 2px solid var(--service-navy);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 2rem;
+}
+
+.service-section .service-related a {
+  border-bottom: 1px solid var(--service-line);
+  color: var(--service-ink);
+  display: block;
+  font-weight: 700;
+  padding: 0.85rem 0;
+  text-decoration: none;
+}
+
+.service-section .service-related a:hover {
+  color: var(--service-blue);
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+}
+
+/* ===================================
+   Opiniones
+   =================================== */
+
+.customer-reviews {
+  background: var(--service-surface);
+  border-radius: 20px;
+  margin-top: 5rem;
+  padding: 3rem clamp(1rem, 4vw, 3rem);
+}
+
+.customer-reviews .section-header {
+  margin: 0 0 2rem;
+  max-width: 40rem;
+}
+
+.customer-reviews .section-title {
+  color: var(--service-ink);
+  font-size: clamp(1.6rem, 2.8vw, 2.1rem);
+  font-weight: 800;
+  line-height: 1.15;
+  margin: 0 0 0.5rem;
+}
+
+.customer-reviews .section-description {
+  color: var(--service-muted);
+  margin: 0;
+}
+
+.customer-reviews-board {
+  background: #fff;
+  border-radius: 14px;
+  min-height: 28rem;
+  padding: clamp(0.5rem, 2vw, 1.25rem);
+}
+
+.service-home-action {
+  margin-top: 2.5rem;
+}
+
+.service-button--home {
+  background: transparent;
+  border-color: transparent;
+  color: var(--service-navy);
+  min-height: 0;
+  padding: 0.25rem 0;
+}
+
+.service-button--home:hover {
+  background: transparent;
+  border-color: transparent;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.footer .service-shell {
+  max-width: 1300px;
+  padding: 0 1.5rem;
+  width: 100%;
+}
+
+.service-mobile-contact {
+  display: none;
+}
+
+:focus-visible {
+  outline: 3px solid var(--service-accent);
+  outline-offset: 3px;
+}
+
+.service-body :focus-visible {
+  outline-color: var(--service-blue);
+}
+
+/* ===================================
+   Tableta: el panel de contacto se va; queda la barra móvil o el navbar
+   =================================== */
+
+@media (max-width: 1080px) {
+  .service-layout {
+    display: block;
+  }
+
+  .service-aside {
+    display: none;
+  }
+
+  .service-body {
+    margin: 0 auto;
+    max-width: 760px;
+  }
+}
+
+@media (max-width: 959px) {
+  /* El hero ocupa justo la pantalla visible entre la cabecera y la barra de
+     contacto (svh = con las barras del navegador desplegadas). La foto se
+     queda con el alto que deja el texto; si no cabe, el hero crece. */
+  .service-hero {
+    display: flex;
+    flex-direction: column-reverse;
+    min-height: calc(100svh - var(--navbar-height, 69px) - var(--contact-bar-height, 0px));
+  }
+
+  .service-hero-media {
+    flex: 1 1 auto;
+    min-height: 0;
+    width: 100%;
+  }
+
+  /* Alto mínimo de la foto, en proporción a su ancho: con menos se corta el
+     sujeto. El punto focal de cada una está en ServiceHero.astro. */
+  .service-hero-media::before {
+    content: "";
+    display: block;
+    padding-top: 43%;
+  }
+
+  .service-hero--inset .service-hero-media {
+    align-self: stretch;
+    min-height: 0;
+    padding: 0;
+  }
+
+  .service-hero--inset .service-hero-image {
+    aspect-ratio: auto;
+    border-radius: 0;
+    height: 100%;
+    max-width: none;
+    position: absolute;
+  }
+
+  .service-hero-copy {
+    align-self: center;
+    margin: 0 auto;
+    max-width: none;
+    padding: clamp(1rem, 3svh, 2.25rem) 0 clamp(1.1rem, 3.4svh, 2.75rem);
+    width: min(760px, calc(100% - 3rem));
+  }
+}
+
+@media (max-width: 720px) {
+  /* Alto de .service-mobile-contact: botones, relleno y borde */
+  :root {
+    --contact-bar-height: calc(48px + 1.4rem + 1px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .service-hero .google-rating-inline-row {
+    margin-bottom: 0.5rem;
+  }
+
+  .service-eyebrow {
+    margin-top: 0;
+  }
+
+  .service-shell {
+    width: calc(100% - 2.5rem);
+  }
+
+  .service-hero-copy {
+    width: calc(100% - 2.5rem);
+  }
+
+  .service-navbar > .lang-switcher {
+    margin: 0;
+    padding: 0 0.75rem 0 0;
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .service-header .service-shell {
+    display: block;
+  }
+
+  .service-header .nav-wrapper {
+    justify-content: center;
+    position: relative;
+  }
+
+  .service-header .header-buttons .btn-call-header {
+    display: none;
+  }
+
+  .service-hero h1 {
+    font-size: clamp(2rem, 9vw, 2.5rem);
+    margin-bottom: clamp(0.6rem, 1.8svh, 1.25rem);
+  }
+
+  .service-lede {
+    font-size: 1.02rem;
+  }
+
+  .service-actions {
+    display: none;
+  }
+
+  .service-main {
+    padding: 2.75rem 0 6.5rem;
+  }
+
+  .service-card,
+  .service-card--with-image {
+    display: block;
+  }
+
+  .service-card > p {
+    margin-top: 0.5rem;
+  }
+
+  .service-card--with-image picture {
+    margin-bottom: 1rem;
+  }
+
+  .service-card-image {
+    aspect-ratio: 16 / 9;
+  }
+
+  .service-body .community-services .community-services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-section {
+    margin-top: 2.75rem;
+  }
+
+  .service-section-intro {
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  .service-section-photo,
+  .service-section-photo--wide {
+    aspect-ratio: 16 / 10;
+    width: 100%;
+  }
+
+  .service-section-image {
+    flex-basis: 120px;
+    height: 120px;
+    width: 120px;
+  }
+
+  .service-section--tint {
+    margin: 2.75rem -1.25rem 0;
+    border-radius: 0;
+    padding: 1.75rem 1.25rem;
+  }
+
+  .service-checklist,
+  .service-related {
+    grid-template-columns: 1fr;
+  }
+
+  .service-brands-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .faq-answer p {
+    padding-right: 0;
+  }
+
+  .customer-reviews {
+    border-radius: 0;
+    margin: 3.5rem -1.25rem 0;
+    padding: 2.5rem 1rem;
+  }
+
+  .service-mobile-contact {
+    -webkit-backdrop-filter: saturate(180%) blur(16px);
+    backdrop-filter: saturate(180%) blur(16px);
+    animation: service-contact-in 500ms var(--service-ease) 300ms both;
+    background: rgba(255, 255, 255, 0.92);
+    border-top: 1px solid var(--service-line);
+    bottom: 0;
+    display: grid;
+    gap: 0.6rem;
+    grid-template-columns: 1fr 1fr;
+    left: 0;
+    padding: 0.7rem 1rem calc(0.7rem + env(safe-area-inset-bottom));
+    position: fixed;
+    right: 0;
+    z-index: 10;
+  }
+
+  .service-mobile-contact a {
+    align-items: center;
+    background: var(--service-accent);
+    border-radius: 10px;
+    color: var(--service-navy);
+    display: flex;
+    font-family: var(--service-font);
+    font-size: 0.95rem;
+    font-weight: 800;
+    gap: 0.55rem;
+    justify-content: center;
+    min-height: 48px;
+    text-decoration: none;
+  }
+
+  .service-mobile-contact a:active {
+    transform: scale(0.97);
+  }
+
+  .service-mobile-contact i {
+    font-size: 1.05em;
+  }
+
+  .service-mobile-contact a:last-child {
+    background: #1faa52;
+    color: #fff;
+  }
+
+  /* El botón "volver arriba" sube por encima de la barra fija para no taparla:
+     alto de los botones (48px) + relleno vertical de la barra + margen. */
+  .service-mobile-contact ~ .scroll-top {
+    bottom: calc(48px + 1.4rem + 0.75rem + env(safe-area-inset-bottom) + var(--scroll-top-offset));
+  }
+}
+
+/* Pantallas bajas: antes la foto y el titular que el antetítulo */
+@media (max-width: 720px) and (max-height: 700px) {
+  .service-eyebrow {
+    display: none;
+  }
+}
+
+/* Móvil en horizontal: foto y texto en paralelo, no uno sobre otro */
+@media (max-width: 959px) and (max-height: 700px) and (orientation: landscape) {
+  .service-hero {
+    flex-direction: row;
+  }
+
+  .service-hero-copy {
+    flex: 0 0 60%;
+    margin: 0;
+    padding: 1rem 1.25rem;
+    width: auto;
+  }
+}
+
+@keyframes service-contact-in {
+  from {
+    translate: 0 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .service-mobile-contact {
+    animation: none;
+  }
+}
+</style><style>.footer .container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.footer {
+  --footer-accent: #f2b634;
+  --footer-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  background:
+    radial-gradient(ellipse 60% 80% at 0% 0%, rgba(47, 91, 211, 0.18), transparent 70%),
+    #0b1530;
+  color: #fff;
+  overflow: hidden;
+  padding: 4.5rem 0 2rem;
+  position: relative;
+}
+
+.footer::before {
+  background: linear-gradient(90deg, transparent, rgba(242, 182, 52, 0.7), transparent);
+  content: "";
+  height: 1px;
+  inset: 0 0 auto;
+  position: absolute;
+}
+
+.footer-content {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  display: grid;
+  gap: 3rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  margin-bottom: 2rem;
+  padding-bottom: 3rem;
+}
+
+.footer-title,
+.footer-subtitle {
+  color: #fff;
+  display: block;
+  font-family: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  margin: 0 0 1.25rem;
+  padding-bottom: 0;
+}
+
+.footer-title { font-size: 1.25rem; }
+
+.footer-subtitle {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.footer-title::after {
+  background: var(--footer-accent);
+  border-radius: 999px;
+  content: "";
+  display: block;
+  height: 3px;
+  margin-top: 0.75rem;
+  width: 32px;
+}
+
+.footer-description,
+.footer-list li,
+.footer-list a,
+.footer-bottom {
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.footer-description { font-size: 0.93rem; line-height: 1.7; margin: 0 0 1.5rem; max-width: 34ch; }
+
+.footer-social,
+.payment-icons {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.footer-social { gap: 0.625rem; }
+
+.social-link {
+  align-items: center;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  color: rgba(255, 255, 255, 0.8);
+  display: flex;
+  height: 40px;
+  justify-content: center;
+  text-decoration: none;
+  transition: background-color 320ms var(--footer-ease), border-color 320ms var(--footer-ease), color 320ms var(--footer-ease), transform 320ms var(--footer-ease);
+  width: 40px;
+}
+
+.social-link:hover { background: var(--footer-accent); border-color: var(--footer-accent); color: #0b1530; transform: translateY(-3px); }
+
+.footer-payment-methods { margin: 1.5rem 0; }
+.footer-payment-methods p { color: rgba(255, 255, 255, 0.9); margin: 0 0 0.5rem; }
+.payment-icons { font-size: 2rem; gap: 1.5rem; }
+.payment-method-image { display: block; height: auto; max-width: 100%; }
+.payment-method-image-cards { width: 138px; }
+.payment-method-image-bizum { width: 96px; }
+.payment-icons i,
+.footer-list li i { color: var(--footer-accent); }
+
+.footer-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-list li { align-items: center; display: flex; font-size: 0.93rem; gap: 0.6rem; }
+.footer-list li i { font-size: 0.8rem; opacity: 0.9; width: 18px; }
+.footer-list a {
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+  text-decoration: none;
+  transition: color 320ms var(--footer-ease), background-size 420ms var(--footer-ease);
+}
+.footer-list a:hover { background-size: 100% 1px; color: #fff; }
+.footer-links {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 2.5rem 0;
+  padding-top: 2.5rem;
+}
+.footer-links-list {
+  display: grid;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.footer-links-list a {
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 0.88rem;
+  line-height: 1.4;
+  text-decoration: none;
+  transition: color 320ms var(--footer-ease);
+}
+.footer-links-list a:hover { color: #fff; text-decoration: underline; }
+.footer-company { font-size: 0.8rem; }
+@media (max-width: 768px) {
+  .footer-links { grid-template-columns: 1fr; }
+}
+.footer-bottom { font-size: 0.85rem; padding-top: 0; text-align: center; }
+.footer-bottom p { margin: 0 0 1rem; }
+
+@media (max-width: 768px) {
+  .footer { padding-top: 3.5rem; }
+  .footer-content { gap: 2.25rem; grid-template-columns: 1fr; }
+}
+
+@media (max-width: 576px) {
+  .payment-method-image-cards { width: 120px; }
+  .payment-method-image-bizum { width: 84px; }
+}
+</style><style>.not-found[data-astro-cid-ibpinaeu]{padding:3rem 1.5rem 4rem}.not-found-logo[data-astro-cid-ibpinaeu]{margin-bottom:2rem;display:inline-block}.not-found[data-astro-cid-ibpinaeu] h1[data-astro-cid-ibpinaeu]{margin:0 0 1rem}.not-found[data-astro-cid-ibpinaeu] ul[data-astro-cid-ibpinaeu]{gap:.5rem;padding-left:1.25rem;display:grid}
 </style></head><body data-astro-cid-ibpinaeu><main class="service-shell not-found" data-astro-cid-ibpinaeu><a href="/" class="not-found-logo" data-astro-cid-ibpinaeu><img src="/img/logo-308.webp?v=65a91e091139" width="154" height="40" alt="Cerrajería Merafex" data-astro-cid-ibpinaeu></a><h1 data-astro-cid-ibpinaeu>Página no encontrada</h1><p data-astro-cid-ibpinaeu>La página que buscas no existe o ha cambiado de dirección. Vuelve al inicio o elige uno de nuestros servicios de cerrajería en Barcelona.</p><p data-astro-cid-ibpinaeu><a class="service-button" href="/" data-astro-cid-ibpinaeu> <i class="fas fa-arrow-left" aria-hidden="true" data-astro-cid-ibpinaeu></i> Volver al inicio</a></p><h2 data-astro-cid-ibpinaeu>Servicios de cerrajería</h2><ul data-astro-cid-ibpinaeu><li data-astro-cid-ibpinaeu><a href="/apertura-puertas-barcelona/" data-astro-cid-ibpinaeu>Apertura de puertas en Barcelona</a></li><li data-astro-cid-ibpinaeu><a href="/cambio-cerraduras-barcelona/" data-astro-cid-ibpinaeu>Cambio de cerraduras en Barcelona</a></li><li data-astro-cid-ibpinaeu><a href="/instalacion-escudos-seguridad-barcelona/" data-astro-cid-ibpinaeu>Instalación de escudos de seguridad en Barcelona</a></li><li data-astro-cid-ibpinaeu><a href="/cerrajero-urgente-barcelona/" data-astro-cid-ibpinaeu>Cerrajero urgente en Barcelona</a></li><li data-astro-cid-ibpinaeu><a href="/cerraduras-inteligentes-barcelona/" data-astro-cid-ibpinaeu>Instalación de cerraduras inteligentes</a></li><li data-astro-cid-ibpinaeu><a href="/precios-cerrajero-barcelona/" data-astro-cid-ibpinaeu>¿Cuánto cuesta un cerrajero en Barcelona?</a></li><li data-astro-cid-ibpinaeu><a href="/evitar-estafas-cerrajeros-barcelona/" data-astro-cid-ibpinaeu>Cómo evitar estafas de cerrajeros en Barcelona</a></li><li data-astro-cid-ibpinaeu><a href="/que-hacer-si-te-quedas-fuera-de-casa/" data-astro-cid-ibpinaeu>Qué hacer si te quedas fuera de casa en Barcelona</a></li></ul></main><footer class="footer" data-nosnippet><div class="container"><div class="footer-content"><div class="footer-section"><h3 class="footer-title">Cerrajería Merafex, S.L.</h3><p class="footer-description">Cerrajeros en Barcelona y el área metropolitana: apertura de puertas, cambio de cerraduras y bombines y seguridad para viviendas, locales y comunidades.</p><div class="footer-social"><a href="https://www.facebook.com/merafexsl/" aria-label="Facebook" class="social-link" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a><a href="https://www.instagram.com/merafexsl" aria-label="Instagram" class="social-link" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a><a href="https://wa.me/34611375495" aria-label="WhatsApp" class="social-link" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a></div><div class="footer-payment-methods"><p><strong>Métodos de pago:</strong></p><div class="payment-icons"><img src="/img/visa-mastercard.webp?v=06ec885ba84a" alt="Pago con Visa y MasterCard" class="payment-method-image payment-method-image-cards" width="200" height="60" loading="lazy"><img src="/img/bizum.webp?v=aacaae01e154" alt="Pago con Bizum" class="payment-method-image payment-method-image-bizum" width="196" height="60" loading="lazy"><i class="fas fa-money-bill-wave" title="Efectivo"></i><i class="fas fa-building-columns" title="Transferencia Bancaria"></i></div></div></div><div class="footer-section"><h4 class="footer-subtitle">Contacto</h4><ul class="footer-list"><li><i class="fas fa-phone-flip"></i><a href="tel:+34611375495">611 37 54 95</a></li><li><i class="fab fa-whatsapp"></i><a href="https://wa.me/34611375495" target="_blank" rel="noopener">WhatsApp</a></li><li><i class="fas fa-envelope"></i><a href="mailto:info@merafex.es">info@merafex.es</a></li><li><i class="fas fa-language"></i><span>Atendemos en: Español · Català · English</span></li></ul></div><div class="footer-section"><h4 class="footer-subtitle">Horario</h4><ul class="footer-list"><li>Lunes a Viernes: 09:00 - 20:00</li><li>Urgencias en horario laborable, según disponibilidad</li></ul></div><div class="footer-section"><h4 class="footer-subtitle">Legal</h4><ul class="footer-list"><li><a href="/aviso-legal/">Aviso Legal</a></li><li><a href="/politica-privacidad/">Política de Privacidad</a></li><li><a href="/condiciones-uso/">Condiciones de Uso</a></li><li><a href="/politica-cookies/">Política de Cookies</a></li><li><a href="#" id="reopenCookieBanner">Gestionar cookies</a></li></ul></div></div><nav class="footer-links" aria-label="Servicios"><div class="footer-links-group"><h4 class="footer-subtitle">Servicios</h4><ul class="footer-links-list"><li><a href="/apertura-puertas-barcelona/">Apertura de puertas en Barcelona</a></li><li><a href="/cambio-cerraduras-barcelona/">Cambio de cerraduras en Barcelona</a></li><li><a href="/instalacion-escudos-seguridad-barcelona/">Instalación de escudos de seguridad en Barcelona</a></li><li><a href="/cerrajero-urgente-barcelona/">Cerrajero urgente en Barcelona</a></li><li><a href="/cerraduras-inteligentes-barcelona/">Instalación de cerraduras inteligentes</a></li><li><a href="/cerrajeria-comunidades-barcelona/">Cerrajería para Comunidades, Fincas, Propietarios y Vecinos en Barcelona</a></li><li><a href="/instalacion-muelles-cierrapuertas-barcelona/">Instalación de muelles cierrapuertas en Barcelona</a></li><li><a href="/instalacion-puertas-barcelona/">Instalación de puertas en Barcelona</a></li><li><a href="/instalacion-puertas-antiokupa-barcelona/">Instalación de puertas antiokupa en Barcelona</a></li><li><a href="/instalacion-rejas-vallas-barcelona/">Instalación de rejas y vallas en Barcelona</a></li><li><a href="/reparacion-persianas-barcelona/">Reparación de persianas en Barcelona</a></li><li><a href="/pintura-barcelona/">Pintura en Barcelona</a></li></ul></div><div class="footer-links-group"><h4 class="footer-subtitle">Zonas</h4><ul class="footer-links-list"><li><a href="/cerrajero-eixample-barcelona/">Cerrajero en el Eixample</a></li><li><a href="/cerrajero-gracia-barcelona/">Cerrajero en Gràcia</a></li><li><a href="/cerrajero-sant-gervasi-barcelona/">Cerrajero en Sant Gervasi y Sarrià</a></li><li><a href="/cerrajero-les-corts-barcelona/">Cerrajero en Les Corts y la Maternitat</a></li><li><a href="/cerrajero-pedralbes-barcelona/">Cerrajero en Pedralbes</a></li><li><a href="/cerrajero-sant-marti-barcelona/">Cerrajero en Sant Martí y el Poblenou</a></li><li><a href="/cerrajero-sants-barcelona/">Cerrajero en Sants</a></li><li><a href="/cerrajero-ciutat-vella-barcelona/">Cerrajero en Ciutat Vella y el Raval</a></li><li><a href="/cerrajero-hospitalet-de-llobregat/">Cerrajero en L&#39;Hospitalet de Llobregat</a></li><li><a href="/cerrajero-badalona/">Cerrajero en Badalona</a></li><li><a href="/cerrajero-el-prat-de-llobregat/">Cerrajero en El Prat de Llobregat</a></li></ul></div><div class="footer-links-group"><h4 class="footer-subtitle">Guías y empresa</h4><ul class="footer-links-list"><li><a href="/precios-cerrajero-barcelona/">¿Cuánto cuesta un cerrajero en Barcelona?</a></li><li><a href="/evitar-estafas-cerrajeros-barcelona/">Cómo evitar estafas de cerrajeros en Barcelona</a></li><li><a href="/que-hacer-si-te-quedas-fuera-de-casa/">Qué hacer si te quedas fuera de casa en Barcelona</a></li><li><a href="/prevencion-robos-barcelona/">Cómo mejorar la seguridad de una vivienda contra robos</a></li><li><a href="/sobre-nosotros/">Sobre nosotros</a></li></ul></div></nav><div class="footer-bottom"><p>© 2026 Cerrajería Merafex, S.L.
 Todos los derechos reservados.</p><p class="footer-company">NIF B88741087 · Pl. de la Universitat, 3, 08007 Barcelona</p></div></div></footer></body></html>
