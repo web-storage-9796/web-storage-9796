@@ -1246,7 +1246,12 @@ main {
     gap: 1.25rem;
   }
 
-  .service-section-photo,
+  /* Las fotos verticales (puertas) conservan su 4:5 para verse enteras */
+  .service-section-photo {
+    align-self: center;
+    width: min(100%, 400px);
+  }
+
   .service-section-photo--wide {
     aspect-ratio: 16 / 10;
     width: 100%;
